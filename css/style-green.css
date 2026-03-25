@@ -1007,7 +1007,7 @@ footer .credits a {
 }
 
 /* The Close Button */
-.close, .close2, .close3 {
+.close, .close2, .close3, .close4 {
   position: absolute;
   top: 100px;
   right: 35px;
@@ -1017,8 +1017,8 @@ footer .credits a {
   transition: 0.3s;
 }
 
-.close:hover, .close2:hover, .close3:hover,
-.close:focus, .close2:focus, .close3:focus {
+.close:hover, .close2:hover, .close3:hover, .close4:hover,
+.close:focus, .close2:focus, .close3:focus, .close4:focus {
   color: #bbb;
   text-decoration: none;
   cursor: pointer;

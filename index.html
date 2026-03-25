@@ -313,11 +313,21 @@
         </div>
       </div>
       <div class="row">
+
+        <!-- Project 1 -->
         <div class="col-md-4">
           <div class="card card-blog">
             <div class="card-img">
               <img src="img/chaos.png" alt="" class="img-fluid" id="myImg2">
             </div>
+            
+            <!-- The Modal1 -->
+            <div id="myModal" class="modal">
+              <span class="close">&times;</span>
+              <img class="modal-content" id="img01">
+              <div id="caption"></div>
+            </div>
+
             <div class="card-body">
               <div class="card-category-box">
                 <div class="card-category">
@@ -337,42 +347,12 @@
             </div>
           </div>
         </div>
+
+        <!-- Project 2 -->
         <div class="col-md-4">
           <div class="card card-blog">
             <div class="card-img">
               <img src="img/yokai.png" alt="yokai" class="img-fluid" id="myImg2">
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Yokai E-Sport Design</h6>
-                </div>
-              </div>
-              <p class="card-description">
-                Yokai E-Sport is a Team Player in the game of Call Of Duty<br>
-              </p>
-              <a href="https://lexielord.github.io/YOKAI-WebDesign3/" style="font-weight: 600; text-decoration:underline; color:blue">https://lexielord.github.io/YOKAI-WebDesign3/</a>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="#">
-                  <span class="author">Internship/OJT</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <img src="img/Pru.png" alt="" class="img-fluid" id="myImg3">
-            </div>
-
-            <!-- The Modal1 -->
-            <div id="myModal" class="modal">
-              <span class="close">&times;</span>
-              <img class="modal-content" id="img01">
-              <div id="caption"></div>
             </div>
 
             <!-- The Modal2 -->
@@ -380,6 +360,34 @@
               <span class="close2">&times;</span>
               <img class="modal-content" id="img02">
               <div id="caption2"></div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-category-box">
+                <div class="card-category">
+                  <h6 class="category">Yokai E-Sport Design</h6>
+                </div>
+              </div>
+              <p class="card-description">
+                Yokai E-Sport is a Team Player in the game of Call Of Duty <br><br>
+              </p>
+              <a href="https://lexielord.github.io/YOKAI-WebDesign3/">Github Link: <span style="font-weight: 600; text-decoration:underline; color:blue">Yokai Web Design</span></a>
+            </div>
+            <div class="card-footer">
+              <div class="post-author">
+                <a href="#">
+                  <span class="author">Personal Project</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-4">
+          <div class="card card-blog">
+            <div class="card-img">
+              <img src="img/Pru.png" alt="" class="img-fluid" id="myImg3">
             </div>
 
             <!-- The Modal3 -->
@@ -403,6 +411,41 @@
               <div class="post-author">
                 <a href="#">
                   <span class="author">Intership/OJT</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project 4 -->
+         <div class="col-md-4">
+          <div class="card card-blog">
+            <div class="card-img">
+              <img src="img/environment.png" alt="environment" class="img-fluid" id="myImg4">
+            </div>
+
+            <!-- The Modal4 -->
+            <div id="myModal4" class="modal">
+              <span class="close4">&times;</span>
+              <img class="modal-content" id="img04">
+              <div id="caption4"></div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-category-box">
+                <div class="card-category">
+                  <h6 class="category">PH Explore</h6>
+                </div>
+              </div>
+              <p class="card-description">
+                Explore the breathtaking mountains, forests, and oceans of the Philippines, where nature’s beauty awaits at every corner.  <br><br><br>
+              </p>
+              <a href="https://lexielord.github.io/PhExplore/">Github Link: <span style="font-weight: 600; text-decoration:underline; color:blue">PH Eplore Landing Page</span></a>
+            </div>
+            <div class="card-footer">
+              <div class="post-author">
+                <a href="#">
+                  <span class="author">Personal Project</span>
                 </a>
               </div>
             </div>
@@ -528,9 +571,9 @@
   <script src="contactform/contactform.js"></script>
   <script src="js/main.js"></script>
   <script>
-    var modals = document.querySelectorAll("#myModal, #myModal2, #myModal3");
-    var images = document.querySelectorAll("#myImg, #myImg2, #myImg3");
-    var captions = document.querySelectorAll("#caption, #caption2, #caption3");
+    var modals = document.querySelectorAll("#myModal, #myModal2, #myModal3, #myModal4");
+    var images = document.querySelectorAll("#myImg, #myImg2, #myImg3, #myImg4");
+    var captions = document.querySelectorAll("#caption, #caption2, #caption3, #caption4");
 
     images.forEach(function(img, index) {
       img.onclick = function() {
@@ -543,7 +586,7 @@
     });
 
     // Get the close buttons
-    var closeButtons = document.querySelectorAll(".close, .close2, .close3");
+    var closeButtons = document.querySelectorAll(".close, .close2, .close3, .close4");
 
     closeButtons.forEach(function(closeButton, index) {
       closeButton.onclick = function() {
